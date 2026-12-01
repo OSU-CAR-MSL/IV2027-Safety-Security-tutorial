@@ -1,5 +1,4 @@
-# Safety and Security of Autonomous Vehicles: Risk-Aware Control, Adversarial Threats, and Automotive Standards
-
+# Safe and Secure Intelligent Vehicles: From Foundations to Emerging Challenges
 
 **Proposed half-day tutorial · IEEE Intelligent Vehicles Symposium (IV 2027)**  
 **Duration:** 3.5 hours (210 minutes) · **Status:** Proposed; subject to conference acceptance and scheduling  
@@ -52,7 +51,7 @@ This case study examines generative measurement manipulation, tradeoffs between 
 | 01:30–01:55 | Cyber-physical security foundations: threats, residuals, intrusion detection |
 | 01:55–02:30 | Case study 2: model-free stealthy attacks in vehicle CPS |
 | 02:30–02:55 | Automotive safety and cybersecurity standards |
-| 02:55–03:15 | Interactive comparison: uncertain sensing versus intentional attacks |
+| 02:55–03:15 | IEmerging challenges in trustworthy autonomy: world models, vision-language-action (VLA) models, safety assurance, and automotive standards compliance |
 | 03:15–03:30 | Open challenges, early-career Q&A, and closing discussion |
 
 *Final date, session times, venue, and registration instructions will be determined by IEEE IV 2027 if accepted.*
